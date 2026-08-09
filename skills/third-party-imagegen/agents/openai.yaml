@@ -1,0 +1,4 @@
+interface:
+  display_name: "Third-party Image Generator"
+  short_description: "Generate images through a configurable third-party API"
+  default_prompt: "Use $third-party-imagegen to generate an image from my prompt with the configured API."

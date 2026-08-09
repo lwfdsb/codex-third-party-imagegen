@@ -1,0 +1,21 @@
+{
+  "name": "third-party-imagegen",
+  "interface": {
+    "displayName": "Third-party Image Generator"
+  },
+  "plugins": [
+    {
+      "name": "third-party-imagegen",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/lwfdsb/codex-third-party-imagegen.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

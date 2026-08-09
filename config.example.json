@@ -1,0 +1,12 @@
+{
+  "name": "my-image-provider",
+  "endpoint_url": "https://api.example.com/v1/images/generations",
+  "headers": {
+    "Authorization": "Bearer ${THIRD_PARTY_IMAGEGEN_API_KEY}"
+  },
+  "defaults": {
+    "model": "replace-with-provider-model",
+    "size": "1024x1024",
+    "count": 1
+  }
+}

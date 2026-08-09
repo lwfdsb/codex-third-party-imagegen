@@ -1,0 +1,35 @@
+{
+  "name": "third-party-imagegen",
+  "version": "0.2.0",
+  "description": "Generate local images through configurable third-party HTTP image APIs.",
+  "author": {
+    "name": "lwfdsb",
+    "url": "https://github.com/lwfdsb"
+  },
+  "homepage": "https://github.com/lwfdsb/codex-third-party-imagegen#readme",
+  "repository": "https://github.com/lwfdsb/codex-third-party-imagegen",
+  "license": "MIT",
+  "keywords": [
+    "image-generation",
+    "custom-api",
+    "openai-compatible"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Third-party Image Generator",
+    "shortDescription": "Generate images through a configurable external API.",
+    "longDescription": "Call an OpenAI-compatible or custom synchronous image API, validate its response, and save every generated image as a local file.",
+    "developerName": "lwfdsb",
+    "category": "Productivity",
+    "capabilities": [
+      "Image generation",
+      "Custom HTTP API",
+      "Local image output"
+    ],
+    "defaultPrompt": [
+      "Generate an image with my configured third-party image API.",
+      "Use my custom image endpoint to create a product visual.",
+      "Test my OpenAI-compatible image URL without exposing its API key."
+    ]
+  }
+}
